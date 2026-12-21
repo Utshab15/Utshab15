@@ -34,6 +34,18 @@ Building practical things with Python, the web and Arduino IoT.
 
 ---
 
+## 🎮 Roadtrip Game
+
+<div align="center">
+
+<a href="https://utshab15.github.io/roadmap-game/"><img width="100%" src="./assets/game-preview.png" alt="Play my roadtrip game"/></a>
+
+<a href="https://utshab15.github.io/roadmap-game/"><b>TAP TO PLAY →</b></a>
+
+</div>
+
+---
+
 ## 🤝 Connect
 
 <div align="center">
