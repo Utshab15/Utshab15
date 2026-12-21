@@ -16,20 +16,11 @@ Building practical things with Python, the web and Arduino IoT.
 
 ## 🚀 About Me
 
-<img align="right" width="230" src="./assets/halftone-portrait.svg" alt="Halftone portrait of Utshab"/>
+<div align="center">
 
-Utshab here - a developer from Nepal who learns by building real things and fixing whatever breaks along the way.
+<img width="100%" src="./assets/about-card.svg" alt="About Utshab Adhikari"/>
 
-- 🐍 Started coding after SEE (2024) with Python and Discord bots
-- 🌐 Grade 11: frontend - HTML, CSS, JavaScript - plus Photoshop
-- 🔌 Grade 12: Arduino IoT weather station and PHP backend
-- 🎓 NEB Grade 12 finished (May 2026) - open to opportunities
-
-Currently sharpening **PHP + MySQL**, going deeper with **Arduino Cloud / IoT**, and writing more **JavaScript** every week.
-
-My goal is simple: write clean code, ship useful projects, and keep growing as a developer.
-
-<br clear="right"/>
+</div>
 
 ---
 
