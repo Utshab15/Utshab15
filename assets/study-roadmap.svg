@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img" aria-label="Utshab's study roadmap">
+  <defs>
+    <radialGradient id="glow1" cx=".85" cy=".1" r=".6">
+      <stop offset="0" stop-color="#1d4ed8" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx=".05" cy=".95" r=".6">
+      <stop offset="0" stop-color="#0ea5e9" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <style>
+      @keyframes pulse { 0%, 100% { opacity: .12; transform: scale(1); } 50% { opacity: .45; transform: scale(1.6); } }
+      .halo { animation: pulse 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    </style>
+  </defs>
+
+  <rect x="6" y="6" width="1068" height="528" rx="20" fill="#0d1117" stroke="#1e293b"/>
+  <rect x="6" y="6" width="1068" height="528" rx="20" fill="url(#glow1)"/>
+  <rect x="6" y="6" width="1068" height="528" rx="20" fill="url(#glow2)"/>
+
+  <text x="60" y="64" font-family="Consolas, monospace" font-size="13" fill="#38bdf8" letter-spacing="4">STUDY ROADMAP</text>
+  <text x="60" y="104" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#f1f5f9">My Journey</text>
+
+  <line x1="92" y1="140" x2="92" y2="466" stroke="url(#lineGrad)" stroke-width="3"/>
+
+  <!-- 1 -->
+  <circle class="halo" cx="92" cy="165" r="13" fill="#38bdf8"/>
+  <circle cx="92" cy="165" r="7" fill="#38bdf8"/>
+  <text x="130" y="160" font-family="Consolas, monospace" font-size="13" fill="#38bdf8">2024 · APRIL</text>
+  <text x="130" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#f1f5f9">Grade 10 (SEE) completed</text>
+  <text x="130" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94a3b8">Finished school - and started teaching myself Python in the same vacation.</text>
+
+  <!-- 2 -->
+  <circle class="halo" style="animation-delay:.6s" cx="92" cy="230" r="13" fill="#38bdf8"/>
+  <circle cx="92" cy="230" r="7" fill="#38bdf8"/>
+  <text x="130" y="225" font-family="Consolas, monospace" font-size="13" fill="#38bdf8">2024 - 2025 · GRADE 11</text>
+  <text x="130" y="247" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#f1f5f9">Plus 2 Science (Computer Major)</text>
+  <text x="130" y="267" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94a3b8">Frontend basics: HTML, CSS, JavaScript - plus Photoshop for design.</text>
+
+  <!-- 3 -->
+  <circle class="halo" style="animation-delay:1.2s" cx="92" cy="295" r="13" fill="#38bdf8"/>
+  <circle cx="92" cy="295" r="7" fill="#38bdf8"/>
+  <text x="130" y="290" font-family="Consolas, monospace" font-size="13" fill="#38bdf8">2025 - 2026 · GRADE 12</text>
+  <text x="130" y="312" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#f1f5f9">IoT + backend year</text>
+  <text x="130" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94a3b8">Built an Arduino weather station on Arduino Cloud and learned PHP for the backend.</text>
+
+  <!-- 4 -->
+  <circle class="halo" style="animation-delay:1.8s" cx="92" cy="360" r="13" fill="#38bdf8"/>
+  <circle cx="92" cy="360" r="7" fill="#38bdf8"/>
+  <text x="130" y="355" font-family="Consolas, monospace" font-size="13" fill="#38bdf8">MAY 2026</text>
+  <text x="130" y="377" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#f1f5f9">Grade 12 (NEB) completed</text>
+  <text x="130" y="397" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94a3b8">Done with +2 Science. Open to opportunities and collaborations.</text>
+
+  <!-- 5 -->
+  <circle class="halo" style="animation-delay:2.4s" cx="92" cy="425" r="13" fill="#38bdf8"/>
+  <circle cx="92" cy="425" r="7" fill="#38bdf8"/>
+  <text x="130" y="420" font-family="Consolas, monospace" font-size="13" fill="#38bdf8">NOW</text>
+  <text x="130" y="442" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#f1f5f9">Learning in public</text>
+  <text x="130" y="462" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94a3b8">PHP + MySQL, Arduino Cloud / IoT, and more JavaScript every week.</text>
+</svg>

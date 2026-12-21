@@ -24,6 +24,16 @@ Building practical things with Python, the web and Arduino IoT.
 
 ---
 
+## 🎓 Study Roadmap
+
+<div align="center">
+
+<img width="100%" src="./assets/study-roadmap.svg" alt="Study roadmap"/>
+
+</div>
+
+---
+
 ## 🤝 Connect
 
 <div align="center">
