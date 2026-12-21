@@ -28,7 +28,7 @@ Building practical things with Python, the web and Arduino IoT.
 
 <div align="center">
 
-<img width="100%" src="./assets/study-roadmap.svg" alt="Study roadmap"/>
+<img width="100%" src="./assets/study-roadmap.svg?v=2" alt="Study roadmap"/>
 
 </div>
 
@@ -95,6 +95,7 @@ Building practical things with Python, the web and Arduino IoT.
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Utshab15&theme=github_dark" alt="Utshab's contribution graph"/>
 
 </div>
+
 
 
 
