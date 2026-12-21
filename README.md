@@ -16,7 +16,7 @@ Building practical things with Python, the web and Arduino IoT.
 
 ## 🚀 About Me
 
-<img align="right" width="180" src="./assets/halftone-portrait.svg" alt="Halftone portrait of Utshab"/>
+<img align="right" width="230" src="./assets/halftone-portrait.svg" alt="Halftone portrait of Utshab"/>
 
 Utshab here - a developer from Nepal who learns by building real things and fixing whatever breaks along the way.
 
