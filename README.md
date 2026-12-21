@@ -51,9 +51,19 @@ My goal is simple: write clean code, ship useful projects, and keep growing as a
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,js,php,html,css,c,arduino,vscode,git,github,mysql,figma&theme=dark&perline=12" alt="Python, JavaScript, PHP, HTML, CSS, C, Arduino, VS Code, Git, GitHub, MySQL, Figma"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,py,c,arduino,php,nodejs,vscode,git,github,mysql,figma&theme=dark&perline=16" alt="HTML, CSS, JavaScript, Python, C, Arduino, PHP, Node.js, VS Code, Git, GitHub, MySQL, Figma"/>
 
 </div>
+
+---
+
+## 🗂️ Projects
+
+|  |  |
+|---|---|
+| <a href="https://github.com/Utshab15/arduino-weather-station"><img src="./assets/thumb-weather.svg" width="340" alt="Arduino Weather Station"/></a><br/><b>Arduino Weather Station</b><br/><sub>Temperature, humidity and pressure in real time, with a rain forecast.</sub><br/>`C++` · `Arduino` · `IoT` · <a href="https://github.com/Utshab15/arduino-weather-station"><b>VISIT →</b></a> | <a href="https://github.com/Utshab15/discord-bot"><img src="./assets/thumb-discord.svg" width="340" alt="Discord Bot"/></a><br/><b>Discord Bot</b><br/><sub>Moderation, roles, userinfo and fun commands with discord.py.</sub><br/>`Python` · `discord.py` · <a href="https://github.com/Utshab15/discord-bot"><b>VISIT →</b></a> |
+| <a href="https://github.com/Utshab15/portfolio"><img src="./assets/thumb-portfolio.svg" width="340" alt="Portfolio Website"/></a><br/><b>Portfolio Website</b><br/><sub>This site: responsive, dark mode, project filter and a CV page.</sub><br/>`HTML` · `CSS` · `JavaScript` · <a href="https://github.com/Utshab15/portfolio"><b>VISIT →</b></a> | <a href="https://github.com/Utshab15/php-web-app"><img src="./assets/thumb-php.svg" width="340" alt="PHP Web Application"/></a><br/><b>PHP Web Application</b><br/><sub>Login system and per-user notes with PHP, MySQL and PDO.</sub><br/>`PHP` · `MySQL` · <a href="https://github.com/Utshab15/php-web-app"><b>VISIT →</b></a> |
+| <a href="https://github.com/Utshab15/minecraft-server-setup"><img src="./assets/thumb-minecraft.svg" width="340" alt="Minecraft Server"/></a><br/><b>Minecraft Server</b><br/><sub>Server setup, configs and the plugin list behind my world.</sub><br/>`Java` · `Plugins` · <a href="https://github.com/Utshab15/minecraft-server-setup"><b>VISIT →</b></a> | <a href="https://github.com/Utshab15/python-automation-scripts"><img src="./assets/thumb-python.svg" width="340" alt="Python Automation Scripts"/></a><br/><b>Python Automation Scripts</b><br/><sub>File organizer, web scraper, password checker and QR generator.</sub><br/>`Python` · `CLI` · <a href="https://github.com/Utshab15/python-automation-scripts"><b>VISIT →</b></a> |
 
 ---
 
@@ -67,10 +77,20 @@ My goal is simple: write clean code, ship useful projects, and keep growing as a
 
 ---
 
+## 🏆 Trophy Case
+
+<div align="center">
+
+<img width="100%" src="./assets/trophy-case.svg" alt="Trophies: Python, PHP, JavaScript, C, HTML/CSS, Arduino"/>
+
+</div>
+
+---
+
 ## 📈 Activity Graph
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Utshab15&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=false&custom_title=Utshab's%20Contribution%20Graph" alt="Utshab's contribution graph"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Utshab15&theme=github_dark" alt="Utshab's contribution graph"/>
 
 </div>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="140" viewBox="0 0 360 140" role="img" aria-label="Python automation scripts thumbnail">
+  <style>
+    @keyframes cursor { 50% { opacity: 0; } }
+    @keyframes slither { to { stroke-dashoffset: -60; } }
+    #cursor { animation: cursor 1s steps(1) infinite; }
+    #snake { animation: slither 2s linear infinite; }
+  </style>
+  <rect width="360" height="140" rx="10" fill="#161b22" stroke="#30363d"/>
+
+  <rect x="34" y="18" width="210" height="104" rx="8" fill="#010409" stroke="#30363d"/>
+  <text x="48" y="42" font-family="Consolas, monospace" font-size="12" fill="#7ee787">&gt;&gt;&gt; import os</text>
+  <text x="48" y="62" font-family="Consolas, monospace" font-size="12" fill="#7ee787">&gt;&gt;&gt; organize()</text>
+  <text x="48" y="82" font-family="Consolas, monospace" font-size="11" fill="#8b949e">moved 12 files ✓</text>
+  <text x="48" y="102" font-family="Consolas, monospace" font-size="12" fill="#7ee787">&gt;&gt;&gt;</text>
+  <rect id="cursor" x="86" y="92" width="7" height="12" fill="#7ee787"/>
+
+  <path id="snake" d="M270 100 q22 -22 44 0 q22 22 44 0" fill="none" stroke="#3fb950" stroke-width="9" stroke-linecap="round" stroke-dasharray="8 14"/>
+  <circle cx="270" cy="100" r="5" fill="#3fb950"/>
+  <circle cx="358" cy="100" r="5" fill="#3fb950"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="140" viewBox="0 0 360 140" role="img" aria-label="Minecraft server thumbnail">
+  <style>
+    @keyframes rise { 0% { transform: translateY(0); opacity: 0; } 25% { opacity: 1; } 100% { transform: translateY(-26px); opacity: 0; } }
+    @keyframes flicker { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .7; transform: scale(.9); } }
+    .px { animation: rise 2.4s ease-out infinite; }
+    #flame { animation: flicker .6s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
+  </style>
+  <rect width="360" height="140" rx="10" fill="#161b22" stroke="#30363d"/>
+
+  <g transform="translate(120 76)">
+    <path d="M-48 0 L0 -24 L48 0 L0 24 Z" fill="#7bc74d"/>
+    <path d="M-48 0 L0 24 L0 52 L-48 28 Z" fill="#8a5a2b"/>
+    <path d="M48 0 L0 24 L0 52 L48 28 Z" fill="#6b4226"/>
+    <path d="M-48 0 L0 -24 L0 -18 L-48 6 Z" fill="#5aa33a"/>
+    <path d="M48 0 L0 -24 L0 -18 L48 6 Z" fill="#5aa33a"/>
+    <rect x="-34" y="10" width="7" height="7" fill="#6b4226"/>
+    <rect x="-16" y="22" width="7" height="7" fill="#5b3a1f"/>
+    <rect x="8" y="14" width="7" height="7" fill="#5b3a1f"/>
+  </g>
+
+  <rect class="px" x="210" y="80" width="5" height="5" fill="#7bc74d"/>
+  <rect class="px" style="animation-delay:.8s" x="230" y="90" width="4" height="4" fill="#58a6ff"/>
+  <rect class="px" style="animation-delay:1.6s" x="250" y="84" width="5" height="5" fill="#fbbf24"/>
+
+  <g transform="translate(290 92)">
+    <rect x="-4" y="-28" width="8" height="30" fill="#8a5a2b"/>
+    <path id="flame" d="M0 -44 q10 10 0 16 q-10 -6 0 -16 Z" fill="#fbbf24"/>
+    <path id="flame" d="M0 -40 q5 6 0 10 q-5 -4 0 -10 Z" fill="#f87171"/>
+  </g>
+</svg>

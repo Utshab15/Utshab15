@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="140" viewBox="0 0 360 140" role="img" aria-label="Arduino weather station thumbnail">
+  <style>
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes drift { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(10px); } }
+    @keyframes rain { 0% { transform: translateY(-6px); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateY(14px); opacity: 0; } }
+    #rays { animation: spin 30s linear infinite; transform-origin: 80px 52px; }
+    #cloud { animation: drift 5s ease-in-out infinite; }
+    .drop { animation: rain 1.2s linear infinite; }
+  </style>
+  <rect width="360" height="140" rx="10" fill="#161b22" stroke="#30363d"/>
+  <circle cx="80" cy="52" r="20" fill="#f5b942"/>
+  <circle id="rays" cx="80" cy="52" r="30" fill="none" stroke="#f5b942" stroke-width="5" stroke-dasharray="5 12" opacity=".5"/>
+  <g id="cloud" fill="#c9d1d9">
+    <ellipse cx="95" cy="70" rx="26" ry="14"/>
+    <ellipse cx="118" cy="64" rx="18" ry="11"/>
+  </g>
+  <g stroke="#58a6ff" stroke-width="2.5" stroke-linecap="round">
+    <line class="drop" x1="98" y1="86" x2="98" y2="94"/>
+    <line class="drop" style="animation-delay:.4s" x1="112" y1="86" x2="112" y2="94"/>
+    <line class="drop" style="animation-delay:.8s" x1="126" y1="86" x2="126" y2="94"/>
+  </g>
+  <rect x="200" y="30" width="130" height="80" rx="8" fill="#010409" stroke="#30363d"/>
+  <text x="265" y="62" text-anchor="middle" font-family="Consolas, monospace" font-size="20" fill="#7ee787">24.6°C</text>
+  <text x="265" y="84" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#58a6ff">61% RH · 1008 hPa</text>
+  <text x="265" y="100" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#8b949e">rain likely</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="140" viewBox="0 0 360 140" role="img" aria-label="Discord bot thumbnail">
+  <style>
+    @keyframes pop { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.04); } }
+    @keyframes blinky { 0%, 90%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+    @keyframes dots { 0%, 20% { opacity: .2; } 50% { opacity: 1; } 100% { opacity: .2; } }
+    #bubble { animation: pop 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    #eyes2 { animation: blinky 4s infinite; transform-box: fill-box; transform-origin: center; }
+    .dot { animation: dots 1.2s infinite; }
+  </style>
+  <rect width="360" height="140" rx="10" fill="#161b22" stroke="#30363d"/>
+
+  <g id="bubble">
+    <rect x="40" y="30" width="150" height="52" rx="14" fill="#4752c4"/>
+    <path d="M60 82 l-8 12 l18 -12 Z" fill="#4752c4"/>
+    <text x="115" y="62" text-anchor="middle" font-family="Consolas, monospace" font-size="14" fill="#fff">!ping</text>
+  </g>
+
+  <circle class="dot" cx="70" cy="104" r="4" fill="#8b949e"/>
+  <circle class="dot" style="animation-delay:.2s" cx="84" cy="104" r="4" fill="#8b949e"/>
+  <circle class="dot" style="animation-delay:.4s" cx="98" cy="104" r="4" fill="#8b949e"/>
+
+  <rect x="240" y="35" width="80" height="60" rx="14" fill="#1f2428" stroke="#30363d"/>
+  <g id="eyes2">
+    <circle cx="262" cy="62" r="7" fill="#5865F2"/>
+    <circle cx="298" cy="62" r="7" fill="#5865F2"/>
+  </g>
+  <path d="M280 35 v-12" stroke="#30363d" stroke-width="3"/>
+  <circle cx="280" cy="18" r="5" fill="#5865F2"/>
+  <path d="M258 80 q22 10 44 0" stroke="#8b949e" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
