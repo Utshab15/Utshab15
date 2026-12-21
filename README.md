@@ -18,7 +18,7 @@ Building practical things with Python, the web and Arduino IoT.
 
 <div align="center">
 
-<img width="100%" src="./assets/about-card.svg?v=3" alt="About Utshab Adhikari"/>
+<img width="100%" src="./assets/about-me.svg" alt="About Utshab Adhikari"/>
 
 </div>
 
@@ -85,5 +85,6 @@ Building practical things with Python, the web and Arduino IoT.
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Utshab15&theme=github_dark" alt="Utshab's contribution graph"/>
 
 </div>
+
 
 
