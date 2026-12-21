@@ -16,11 +16,16 @@ Building practical things with Python, the web and Arduino IoT.
 
 ## 🚀 About Me
 
-<div align="center">
+<img align="right" width="280" src="./assets/ascii-laptop.gif" alt="ASCII art displaying on a laptop"/>
 
-<img width="100%" src="./assets/about-me.svg?v=2" alt="About Utshab Adhikari"/>
+**Utshab Adhikari** · `@Utshab15`
+**Web & App Developer · Nepal**
 
-</div>
+A developer from Nepal focused on web and app development with JavaScript, Python and Node.js. I started with Discord bots and automation scripts and keep shipping real projects.
+
+`On GitHub since 2022` · `7 public repos`
+
+<br clear="right"/>
 
 ---
 
@@ -28,19 +33,7 @@ Building practical things with Python, the web and Arduino IoT.
 
 <div align="center">
 
-<img width="100%" src="./assets/study-roadmap.svg?v=3" alt="Study roadmap"/>
-
-</div>
-
----
-
-## 🎮 Roadtrip Game
-
-<div align="center">
-
-<a href="https://utshab15.github.io/roadmap-game/"><img width="100%" src="./assets/game-preview.png" alt="Play my roadtrip game"/></a>
-
-<a href="https://utshab15.github.io/roadmap-game/"><b>TAP TO PLAY →</b></a>
+<img width="100%" src="./assets/study-roadmap.svg?v=4" alt="Study roadmap"/>
 
 </div>
 
