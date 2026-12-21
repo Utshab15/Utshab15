@@ -28,7 +28,7 @@
     <rect x="-14" y="41" width="28" height="6" rx="2" fill="#64748b"/>
     <circle class="gem" style="animation-delay:.5s" cx="0" cy="12" r="6" fill="#60a5fa"/>
     <path class="star" style="animation-delay:1.4s" d="M24 -10 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2 Z" fill="#fff"/>
-    <text y="68" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#e6edf3">PHP</text>
+    <text y="68" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#e6edf3">Node.js</text>
   </g>
 
   <g transform="translate(390 45)">
@@ -76,7 +76,7 @@
     <rect x="-14" y="41" width="28" height="6" rx="2" fill="#64748b"/>
     <circle class="gem" style="animation-delay:1.7s" cx="0" cy="12" r="6" fill="#1d4ed8"/>
     <path class="star" style="animation-delay:.5s" d="M24 -10 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2 Z" fill="#fff"/>
-    <text y="68" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#e6edf3">Arduino</text>
+    <text y="68" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#e6edf3">Git</text>
   </g>
 </svg>
 

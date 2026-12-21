@@ -34,12 +34,12 @@
   <!-- text -->
   <text x="400" y="98" font-family="Consolas, monospace" font-size="13" fill="#38bdf8" letter-spacing="4">ABOUT ME</text>
   <text x="400" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800" fill="#ffffff">Utshab <tspan fill="url(#nameGrad)">Adhikari</tspan></text>
-  <text x="400" y="184" font-family="Consolas, monospace" font-size="14" fill="#94a3b8">@Utshab15 · Python &amp; Web Developer · Nepal</text>
+  <text x="400" y="184" font-family="Consolas, monospace" font-size="14" fill="#94a3b8">@Utshab15 · Web &amp; App Developer · Nepal</text>
 
-  <text x="400" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#cbd5e1">A developer from Nepal building practical things</text>
-  <text x="400" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#cbd5e1">with Python, the web, and Arduino IoT.</text>
-  <text x="400" y="276" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#cbd5e1">From Discord bots and automation scripts to a</text>
-  <text x="400" y="300" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#cbd5e1">real weather station connected to the cloud.</text>
+  <text x="400" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#cbd5e1">A developer from Nepal focused on web and app</text>
+  <text x="400" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#cbd5e1">development with JavaScript, Python and Node.js.</text>
+  <text x="400" y="276" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#cbd5e1">I started with Discord bots and automation scripts</text>
+  <text x="400" y="300" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#cbd5e1">and keep shipping real projects.</text>
 
   <g>
     <rect x="400" y="360" width="150" height="64" rx="10" fill="#0f172a" stroke="#1e3a5f"/>

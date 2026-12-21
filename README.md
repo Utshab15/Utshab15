@@ -4,7 +4,7 @@
 
 # Hi 👋, Imma Utshab
 
-**Python & Web Developer**
+**Web & App Developer**
 
 **Just Code**
 
@@ -18,7 +18,7 @@ Building practical things with Python, the web and Arduino IoT.
 
 <div align="center">
 
-<img width="100%" src="./assets/about-me.svg" alt="About Utshab Adhikari"/>
+<img width="100%" src="./assets/about-me.svg?v=2" alt="About Utshab Adhikari"/>
 
 </div>
 
@@ -28,7 +28,7 @@ Building practical things with Python, the web and Arduino IoT.
 
 <div align="center">
 
-<img width="100%" src="./assets/study-roadmap.svg?v=2" alt="Study roadmap"/>
+<img width="100%" src="./assets/study-roadmap.svg?v=3" alt="Study roadmap"/>
 
 </div>
 
@@ -52,7 +52,7 @@ Building practical things with Python, the web and Arduino IoT.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,py,c,arduino,php,nodejs,vscode,git,github,mysql,figma&theme=dark&perline=16" alt="HTML, CSS, JavaScript, Python, C, Arduino, PHP, Node.js, VS Code, Git, GitHub, MySQL, Figma"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,py,c,nodejs,vscode,git,github,figma&theme=dark&perline=16" alt="HTML, CSS, JavaScript, Python, C, Node.js, VS Code, Git, GitHub, Figma"/>
 
 </div>
 
@@ -82,7 +82,7 @@ Building practical things with Python, the web and Arduino IoT.
 
 <div align="center">
 
-<img width="100%" src="./assets/trophy-case.svg?v=2" alt="Trophies: Python, PHP, JavaScript, C, HTML/CSS, Arduino"/>
+<img width="100%" src="./assets/trophy-case.svg?v=3" alt="Trophies: Python, PHP, JavaScript, C, HTML/CSS, Arduino"/>
 
 </div>
 
