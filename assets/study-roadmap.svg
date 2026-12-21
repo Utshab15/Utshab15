@@ -58,7 +58,7 @@
   <!-- 5 -->
   <circle class="halo" style="animation-delay:2.4s" cx="92" cy="425" r="13" fill="#38bdf8"/>
   <circle cx="92" cy="425" r="7" fill="#38bdf8"/>
-  <text x="130" y="420" font-family="Consolas, monospace" font-size="13" fill="#38bdf8">NOW</text>
-  <text x="130" y="442" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#f1f5f9">Learning in public</text>
-  <text x="130" y="462" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94a3b8">PHP + MySQL, Arduino Cloud / IoT, and more JavaScript every week.</text>
+  <text x="130" y="420" font-family="Consolas, monospace" font-size="13" fill="#38bdf8">NOW · BACHELOR'S</text>
+  <text x="130" y="442" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#f1f5f9">Studying, working, learning, growing</text>
+  <text x="130" y="462" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94a3b8">Bachelor's studies alongside work - PHP + MySQL, Arduino Cloud / IoT and more JavaScript every week.</text>
 </svg>
