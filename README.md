@@ -16,16 +16,11 @@ Building practical things with Python, the web and Arduino IoT.
 
 ## 🚀 About Me
 
-<img align="right" width="280" src="./assets/ascii-laptop.gif" alt="ASCII art displaying on a laptop"/>
+<div align="center">
 
-**Utshab Adhikari** · `@Utshab15`
-**Web & App Developer · Nepal**
+<img width="100%" src="./assets/about-card-animated.svg" alt="About Utshab Adhikari"/>
 
-A developer from Nepal focused on web and app development with JavaScript, Python and Node.js. I started with Discord bots and automation scripts and keep shipping real projects.
-
-`On GitHub since 2022` · `7 public repos`
-
-<br clear="right"/>
+</div>
 
 ---
 
